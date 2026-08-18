@@ -1,8 +1,9 @@
 {
   "expo": {
-    "name": "home-care-tmp",
-    "slug": "home-care-tmp",
+    "name": "Home Care",
+    "slug": "home-care",
     "version": "1.0.0",
+    "scheme": "homecare",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -20,6 +21,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
   }
 }
